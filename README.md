@@ -27,12 +27,14 @@ Accuracy grows, then stands still for thousands of steps, then jumps. It looks a
 
 No extra answers and no hints at test time; only the way the network learns is changed.
 
-**A harder world.** The new dispute reaches an already trained network, an older dispute is still there, and 23% of the questions are answered by a coin flip. A network that picked its own questions got 4.5 times more disputed rows and still hardly moved: 0.80 against 0.77 at step 10,000. Without the push 2 networks of 8 leave the plateau; with the push by pairs 6 of 8, on average at step 9183; with a helper that may also answer "neither" 6 of 8, at step 7817. On coin rows this helper goes silent by itself in 16 networks of 16.
+**A harder world.** The new dispute reaches an already trained network, an older dispute is still there, and 23% of the questions are answered by a coin flip. A network that picked its own questions got 4.5 times more disputed rows and still hardly moved: 0.80 against 0.77 at step 10,000. By step 10,000, without the push 2 networks of 8 leave the plateau; with the push by pairs 6 of 8, on average at step 9183; with a helper that may also answer "neither" 6 of 8, at step 7817. On coin rows this helper goes silent by itself in 16 networks of 16.
 
 ## Limits
 
 - The networks are tiny and the world is artificial. Nothing here is shown for language models.
 - In the simple world all networks end up equal by step 6000 (0.947). The method shortens the wait; it does not make the network better.
+- In the harder world, too, only the time is shown to change: ordinary networks trained on the plain stream were run further, and all 8 left the plateau between steps 11,400 and 14,700.
+- The method uses the fact that several questions belong to the same game. The ordinary network has this information too, but a stream of unrelated examples does not.
 - The push starts at step 1000 (simple world); this moment was chosen by us.
 - "Leaving the plateau" means accuracy ≥ 0.90 at three checks in a row in the simple world and ≥ 0.85 in the harder one, where no arm reaches 0.90 by step 10,000. For the "push by pairs" arm the 0.85 threshold was chosen after the run.
 - 9183 against 7817 is not a clean comparison: the second helper also starts pushing 500 steps earlier, and it is ahead in 5 networks of 8.
