@@ -1,0 +1,8 @@
+Measured after the run. Gradient of the loss with respect to the game code, by type of question row, ordinary networks, steps 1500-2000 (simple_world/pull_by_row_type.py). Rows: only a peak, only a valley, both, neither, all. Columns: share, cos(peak game, valley game), what is left after cancelling (1 = nothing cancels), length per game, mean length, cos by seed.
+сверка с журналом прогона: наибольшее расхождение пик/впадина 0.000000
+вид ряда                доля  cos(gп,gв)  гашение длина эп. длина ср.   cos по сидам
+только пик              0.23      -0.989    0.128    0.2089    0.1560   -0.986 -0.986 -0.990 -0.993 -0.996 -0.978 -0.996 -0.990
+только впадина          0.22      -0.971    0.155    0.2112    0.1546   -0.972 -0.956 -0.964 -0.986 -0.989 -0.950 -0.979 -0.972
+оба                     0.27      +0.987    0.997    0.0789    0.0497   +0.990 +0.985 +0.979 +0.985 +0.985 +0.996 +0.985 +0.993
+ни того ни другого      0.28      +0.996    0.999    0.1027    0.0744   +0.997 +0.986 +0.999 +0.999 +0.995 +0.999 +0.999 +0.993
+все вопросы             1.00      +0.972    0.993    0.0713    0.0366   +0.993 +0.908 +0.982 +0.984 +0.959 +0.993 +0.969 +0.986
