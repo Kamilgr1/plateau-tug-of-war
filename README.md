@@ -1,6 +1,9 @@
-# Why a neural network marks time for thousands of steps
+# Why a neural network stalls for thousands of training steps
 
-Code and results for the Habr article «Почему при обучении нейросеть тысячи шагов топчется на месте» ("Why a neural network marks time for thousands of training steps"), by Kamil_GR. The article is in Russian.
+Code and results for the Habr article by Kamil_GR:
+
+- English: [Why a Neural Network Stalls for Thousands of Training Steps](https://habr.com/en/articles/1125482/)
+- Russian: [Почему при обучении нейросеть тысячи шагов топчется на месте](https://habr.com/ru/articles/1125460/)
 
 ![Accuracy on peak and valley](figures/plateau_en.png)
 
